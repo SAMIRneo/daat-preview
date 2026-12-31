@@ -1,13 +1,23 @@
-# !DAAT · Atelier continu · v0.3.0
+# !DAAT · Atelier continu · v0.4.0
 
-[Ouvrir l’atelier](https://samirneo.github.io/daat-preview/)
+[Ouvrir !DAAT v0.4.0 sur mobile ou ordinateur](https://samirneo.github.io/daat-preview/)
 
-Organiser un projet en dix étapes, de l’intention à la diffusion. L’exemple modifiable « Les voix de Babel » permet de découvrir les commandes.
+## Scène animée
+
+L’arbre s’ouvre sans compte. Dix disques bicolores se séparent et se recomposent au fil des échanges sur 22 chemins. Les ondes et le journal retracent ces échanges. Le pourcentage indique la progression d’une simulation de 37 secondes qui se renouvelle avec des messages variables. Il peut reculer lorsqu’un test échoue.
+
+- **Pause** fige la scène. **Animer** la relance. Si la réduction des animations est activée sur l’appareil, choisir **Animer** pour démarrer.
+- **Impulsion** envoie un signal aléatoire. Pour choisir son trajet, sélectionner un disque puis une destination proposée. Une impulsion relance la scène en pause.
+- Sur téléphone, **Flux** agrandit la chronologie et le journal. **Arbre** rétablit la vue d’ensemble.
+
+## !DAAT / Projets
+
+Le bouton **!DAAT / Projets** en bas de l’écran ouvre un espace de travail indépendant. On peut y organiser un projet en dix étapes, de l’intention à la diffusion. L’exemple modifiable « Les voix de Babel » permet de découvrir les commandes.
 
 - Dans **Projets**, choisir **＋ Projet** puis ajouter des tâches. Une tâche contient un titre, une étape, un état et des notes. Toucher sa ligne pour la modifier ou la supprimer.
 - Choisir une sphère pour filtrer les tâches par étape. Fermer le filtre ou choisir **Toutes** pour revenir au projet. Sur téléphone, les onglets **Arbre** et **Tâches** partagent la sélection.
 - Orange indique un blocage, bleu une tâche en cours, gris une tâche à faire et vert une étape terminée. Une étape vide n’a pas de pastille. Les états sont prioritaires dans cet ordre. Le pourcentage compte les tâches terminées sur le projet entier. Les particules sur les 22 chemins sont décoratives.
-- **Simulation** conserve l’expérience de la v0.2.0 avec impulsions, ondes et journal fictif. **← Atelier** ramène aux projets. Aucun agent, paiement ou service distant ne traite les tâches.
+- **Retour à l’arbre** reprend la simulation. Aucun agent, paiement ou service distant ne traite les tâches.
 
 ## Données
 
